@@ -1,1 +1,1 @@
-Welcome to the PrimitiveCrafting wiki!
+# Welcome to the PrimitiveCrafting wiki!
