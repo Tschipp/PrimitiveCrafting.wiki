@@ -8,6 +8,7 @@ You can add or remove primitive crafting recipes using CraftTweaker.
 mods.primitivecrafting.addRecipe(IItemStack output, IIngredient a, IIngredient b)
 ```
 
+```
 /**
  * Adds a primitive recipe that is restricted by RecipeStages.
  */
